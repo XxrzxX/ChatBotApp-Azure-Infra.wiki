@@ -68,6 +68,6 @@ This setup includes:
 ✅ Security – IAM roles, Key Vault integration <br>
 
 🔗 Additional Resources
-- Terraform Module Breakdown – Detailed explanation of each module [[ 🧱 Terraform Module Structure]]  
-- CI/CD Integration – Automating deployment using GitHub Actions [[ 📝 CI/CD with GitHub Actions]]  
-- Troubleshooting Guide – Common issues and solutions [[ 🩹 Troubleshooting & Error Handling]] 
+- Terraform Module Breakdown – Detailed explanation of each module [[Terraform Module Structure]]  
+- CI/CD Integration – Automating deployment using GitHub Actions [[CI/CD with GitHub Actions]]  
+- Troubleshooting Guide – Common issues and solutions [[Troubleshooting & Error Handling]] 
